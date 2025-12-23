@@ -1,4 +1,3 @@
-
 - name: disable default nodejs
   ansible.builtin.command: dnf module disable nodejs -y
 
@@ -59,3 +58,4 @@
     daemon_reload: true
     state: restarted
     name: backend
+    enabled: true
